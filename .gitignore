@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+nav_env/
+venv/
+*.pt
+*.pth
