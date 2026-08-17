@@ -1,6 +1,24 @@
+# Virtual environment
+nav_env/
+
+# Python
 __pycache__/
 *.pyc
-nav_env/
-venv/
+
+# Training outputs
+results/
+runs/
+checkpoints/
 *.pt
 *.pth
+
+# CARLA
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
